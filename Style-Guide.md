@@ -149,7 +149,7 @@ All base components that are generic are considered UI elements and  must be all
 |_ elements
 	|_ accordion
 	|_ alert
-	|_ buttonsa
+	|_ buttons
 	|_ dropdown
 	|_ icons
 	...
