@@ -156,7 +156,7 @@ All base components that are generic are considered UI elements and  must be all
 	index.js
 ```
 
-When a component is composed by one or more files, files must be put in a folder with the same name as the component.  For example, each type of buttons below are placed in a subfolder under  `/buttons` folder with an index.js and style.js in it. 
+When a component is composed of one or more files, files must be put in a folder with the same name as the component.  For example, each type of buttons below are placed in a subfolder under  `/buttons` folder with an index.js and style.js in it. 
  
 
 ```
