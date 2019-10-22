@@ -29,3 +29,12 @@ sample commit message to follow.
 - **Data Fetching**: New endpoints should be implemented using GraphQL. See
   [here](https://github.com/DigixGlobal/governance-ui-components/tree/develop/src/api/graphql-queries)
   for examples of how these are implemented.
+
+## References
+
+For reference, please view the following materials to familiarize yourself with how the DAO works:
+
+- [Site Manual](https://ipfs.infura.io/ipfs/QmXg8UNeoStwFc561QzRedkpXJRZAnwikobRydjw3CDem9)
+- [Governance Model](https://drive.google.com/file/d/1IvtL-iY-cj1W2WfTshchCALYw1VGGyjt/view)
+- [Proposal State Diagram](https://github.com/DigixGlobal/dao-contracts/blob/master/doc/digixdao-proposal-state-diagram.jpg)
+
