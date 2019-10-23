@@ -39,4 +39,5 @@ For reference, please view the following materials to familiarize yourself with 
 - [Proposal State Diagram](https://github.com/DigixGlobal/dao-contracts/blob/master/doc/digixdao-proposal-state-diagram.jpg)
 - [Slides - Introduction to DigixDAO](https://docs.google.com/presentation/d/1AEjYAqywbSgmjDa9Yxl0_fq0WUioDw1DnU4I28BBLy4/edit#slide=id.g1f88252dc4_0_1535)
 - [Slides - DigixDAO Tech Spec](https://docs.google.com/presentation/d/1JVpv1tewW-YsBuFSWkaWJ7K_KudWDH4bgQpJ71XFA9U/edit#slide=id.p)
+- [Onboarding Notes](https://docs.google.com/document/d/19Zq_cJLhOx2yizBykPqP23nnpoJvRPgfOhwoSKosgSs/edit#)
 
